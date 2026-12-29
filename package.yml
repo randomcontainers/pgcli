@@ -18,7 +18,7 @@ upstream:
   tag-pattern: '^(\d+\.\d+\.\d+)$'
   version-template: '{1}'
   versioning: semver
-  version: 4.8.0
+  version: 4.8.1
   cooldown: 24h
   publisher: dbcli/pgcli
 image:
